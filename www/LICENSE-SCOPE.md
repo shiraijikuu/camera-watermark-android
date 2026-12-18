@@ -16,8 +16,8 @@ Camera-WaterMark Android（Capacitor 8 + WebView 内核）的授权范围说明�
 ## 1. 生效版本与 Commit 边界
 
 - **历史 MIT 范围**：迁移提交之前的全部提交、Tag（`v3.0`、`v3.0-build12` 等）与已发布 APK/Release 继续按 MIT 授权；不重写历史、不删除旧 Release/Tag。
-- **新生效范围**：迁移提交（hash 确认文本并提交后补登）起的自研代码适用 PolyForm Noncommercial License 1.0.0 + 商用作品额外许可。
-- 本地迁移前基线：`0015fdc92492df97e8e14da5c09c598e207e25c0`。2026-12-18 已通过临时 SOCKS 代理 fetch，确认远端 `origin/main` 为 `de630b9`（build17–20，仅更新 `update.json` 等发布通道内容）；本地已快进到 `de630b9`，无本地独有提交。快进前的工作区改动（`versionCode 20`、`www/sw.js` 缓存版本、内核、许可与模板文件）已通过补丁备份与 stash/pop 保留，未强推、未覆盖远端历史；这些发布 WIP 与许可提交的分组仍需在正式提交时确认。
+- **新生效范围**：许可证迁移提交 `3f43b0f`（annotated tag `license-polyform-20261218`）起的自研代码适用 PolyForm Noncommercial License 1.0.0 + 商用作品额外许可；前一提交 `3d4a0b8` 为 build20 内核、SW 缓存与 `versionCode 20` 功能同步。
+- 远端 build17–20 更新通道基线为 `de630b9`；功能提交 `3d4a0b8` 与许可提交 `3f43b0f` 均为快进推送，未强推、未覆盖远端历史。`HANDOFF_FOR_CODEX.md` 等非许可笔记仍保留为未提交工作区改动。
 - 新许可自包含迁移提交的下一个 Android 发布版本起在 Release 说明中注明。
 
 ## 2. 授权范围（精确路径）
