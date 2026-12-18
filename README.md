@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-源码-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shiraijikuu/camera-watermark)
 
 > 相机照片水印工具安卓端：离线读取 EXIF，添加文字 / 图片 / 模糊卡片水印，导出直存系统相册。
-> 作者：**shiraijikuu**　|　协议：MIT
+> 作者：**shiraijikuu**　|　协议：核心代码 PolyForm NC 1.0.0（历史版本 MIT），见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)；商用作品许可见 [COMMERCIAL-WORK-PERMISSION.md](COMMERCIAL-WORK-PERMISSION.md)
 
 **EN:** Offline camera-photo watermark tool for Android. Reads EXIF (brand / model / focal / shutter / aperture / ISO / date) and stamps text, image, or blur-card watermarks; brand-logo & parameter-badge presets; 8 themes; exports straight to the system gallery (`Pictures/Camera-WaterMark`). Built with a single-file HTML5 Canvas kernel wrapped by Capacitor 8 (WebView).
 
@@ -30,4 +30,8 @@
 - 详细交接见 [`HANDOFF_FOR_CODEX.md`](HANDOFF_FOR_CODEX.md) 与 [`BUILD_ANDROID.md`](BUILD_ANDROID.md)。
 
 ## 许可 / License
-MIT
+
+- 自研核心代码：[PolyForm Noncommercial License 1.0.0](LICENSE)；授权范围、第三方品牌素材与历史 MIT 版本边界见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
+- 使用本软件处理、生成的照片与作品可用于商业摄影、客户交付、自媒体等商业活动，见 [COMMERCIAL-WORK-PERMISSION.md](COMMERCIAL-WORK-PERMISSION.md)；该许可不覆盖软件核心代码本身的商业化。
+- `www/templates/` 为已抽取的自有内置模板数据（画框与文字预设），按 [MIT License](www/templates/LICENSE) 授权；模板渲染与交互逻辑仍属于 PolyForm 核心。
+- 已发布的历史版本（Tag/Release）继续按 MIT 授权。`www/presets/` 内品牌标识为第三方商标/素材，不随版权许可授予商标权。
